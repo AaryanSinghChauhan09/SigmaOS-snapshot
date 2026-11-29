@@ -1,0 +1,26 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-snapshot"
+kind = "system_tool"
+version = "0.1.0"
+format = "bash"
+id = "sigmaos-snapshot"
+license = "GPL-3.0-or-later"
+description = "Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["system_snapshots"]
+depends_on = ["sigmaos-btrfs-subvols"]
+
+[maturity]
+status = "Stable"
+test_evidence = "Shell script syntax validated"
+next_milestone = "Scheduled snapshot automation"
