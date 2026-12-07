@@ -33,6 +33,12 @@ pub struct SnapshotConfig {
     pub snapshots: BTreeMap<String, Snapshot>,
 }
 
+impl Default for SnapshotConfig {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl SnapshotConfig {
     pub fn new() -> Self {
         Self {
