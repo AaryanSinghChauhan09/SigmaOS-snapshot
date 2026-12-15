@@ -78,6 +78,11 @@ fn cmd_create(paths: &[String]) -> Result<(), Box<dyn std::error::Error>> {
         size,
         path: archive.display().to_string(),
     })?;
+    // Retention: drop the oldest snapshots beyond max_snapshots and remove
+    // their archives (Nix-generations-style keep-N policy).
+    for old in cfg.prune() {
+        let _ = fs::remove_file(&old.path);
+    }
     save(&cfg)?;
     println!(
         "snapshot '{}' created ({} bytes, {} path(s))",
@@ -131,7 +136,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let args: Vec<String> = env::args().skip(1).collect();
     if args.is_empty() {
         eprintln!(
-            "usage: sigmaos-snapshot <command>\ncommands: create [PATH...] list remove restore <id> [TARGET] path"
+            "usage: sigmaos-snapshot <command>\ncommands: create [PATH...] list remove restore <id> [TARGET] prune path"
         );
         return Ok(());
     }
@@ -152,6 +157,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
             save(&cfg)?;
             println!("snapshot '{}' removed", args[1]);
+        }
+        "prune" => {
+            let mut cfg = load();
+            let dropped = cfg.prune();
+            for old in &dropped {
+                let _ = fs::remove_file(&old.path);
+            }
+            save(&cfg)?;
+            println!("pruned {} snapshot(s)", dropped.len());
         }
         "restore" => {
             if args.len() < 2 {
