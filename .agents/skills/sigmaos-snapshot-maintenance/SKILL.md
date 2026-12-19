@@ -1,6 +1,6 @@
 ---
 name: sigmaos-snapshot-maintenance
-description: Maintain SigmaOS-snapshot (sigmaos): Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration.
+description: "Maintain SigmaOS-snapshot (sigmaos): Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration."
 ---
 
 # SigmaOS-snapshot Maintenance & Parity Skill
