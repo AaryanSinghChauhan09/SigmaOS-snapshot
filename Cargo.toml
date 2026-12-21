@@ -3,7 +3,7 @@ name = "sigmaos_snapshot"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: snapshot"
+description = "Btrfs system snapshot and rollback controller â create, list, restore, delete, diff, and clean snapshots with pacman hook integration."
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
