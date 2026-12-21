@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-snapshot
 - **Description:** Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration.
-- **Implementation:** Rust crate — 2 source file(s), ~334 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~334 LOC + shell tool(s): `sigmaos-snapshot`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
