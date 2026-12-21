@@ -28,3 +28,10 @@ Related but distinct components:
 - The ISO also ships a bash `sigmaos-snapshot` (`usr/local/bin/`) that drives
   Btrfs subvolumes directly; this crate is the Rust-native core for the same
   command surface.
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-btrfs-subvols](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols) — declared dependency
