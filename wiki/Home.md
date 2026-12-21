@@ -4,7 +4,7 @@ Btrfs system snapshot and rollback controller — create, list, restore, delete,
 
 ## Overview
 
-`SigmaOS-snapshot` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-snapshot` — Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
