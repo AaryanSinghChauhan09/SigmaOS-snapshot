@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["system_snapshots"]
-depends_on = ["sigmaos-btrfs-subvols"]
-
+depends_on = ["SigmaOS-btrfs-subvols"]
 [maturity]
 status = "Stable"
 test_evidence = "Shell script syntax validated"
