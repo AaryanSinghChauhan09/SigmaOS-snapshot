@@ -12,7 +12,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** fix: normalize depends_on entries to fleet repo names (2026-12-22)
-- **Working tree:** 2 uncommitted change(s)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
