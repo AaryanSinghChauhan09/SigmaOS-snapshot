@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-snapshot
-- **Description:** Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration.
+- **Description:** Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration
 - **Implementation:** Rust — 2 source file(s), ~334 LOC + 1 shell script(s), ~69 LOC + shell tool(s): `sigmaos-snapshot`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** fix: normalize depends_on entries to fleet repo names (2026-12-22)
-- **Working tree:** 4 uncommitted change(s)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

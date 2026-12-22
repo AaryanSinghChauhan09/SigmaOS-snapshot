@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration.
+- **Description:** Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-snapshot` · Version `0.1.0` · Kind `system_tool` · Category `sigmaos`
 - **Declared Maturity:** `Stable` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
@@ -62,6 +62,22 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Implement atomic, lockfile-guarded transactions with pre/post-transaction hooks and rollback snapshots (pacman/Nix pattern).
 2. Enforce cryptographic signature + SHA-256/BLAKE3 manifest verification across all build and install pipelines.
 3. Wire reproducible chroot/container builds and QEMU boot/install smoke tests into CI.
+
+### 4.3 Debian-Track Readiness (Debian/Mint-style stability)
+
+Snapshots are the Debian-track safety net for `apt` upgrades:
+
+1. **Signed publish** — `.deb` packages built by `scripts/build-deb.sh` must be ingested into the `trixie-sigmaos` reprepro suite via `SigmaOS-pkgs-deb/scripts/publish-deb.sh`, signed with a maintainer-held GPG signing key (`SIGMAOS_DEB_SIGN_KEY` from CI secrets, never committed).
+2. **Repo hosting** — the suite served over HTTPS and referenced via `SIGMAOS_DEB_REPO_URL` when building the Debian live image.
+3. **Installed-system verification** — `apt install sigmaos-snapshot` on a clean trixie system; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+4. **Parity upkeep** — keep snapshot/rollback hooks in sync with `apt` upgrade cycles; bump `COMPONENT.toml` `next_milestone` when a gate flips.
+
+### 4.4 Maintenance & R&D (Debian-like stability)
+
+- Track `snapper`/Btrfs tooling upstream and backport safe snapshot semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every snapshot subcommand vs. Debian/btrfs reference behavior, with exit-code fidelity notes.
+- Regression watch: run snapshot tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible snapshot metadata (deterministic timestamps, content-addressed snapshot names) for bit-identical snapshots across rebuilds.
 
 <!-- sigmaos-whats-next:begin -->
 

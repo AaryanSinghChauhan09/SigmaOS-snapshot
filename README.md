@@ -3,7 +3,7 @@
 SigmaOS component: **snapshot**.
 
 ## Overview
-Snapshot manager for SigmaOS.
+Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration.
 
 ## Commands
 
@@ -35,3 +35,14 @@ Related but distinct components:
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
 - [SigmaOS-btrfs-subvols](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols) — declared dependency
+
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+Snapshots are the Debian-track safety net for `apt` upgrades:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh`
+      (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-snapshot`;
+      `piuparts` + `autopkgtest` smoke green in CI.
+- [ ] Keep snapshot hooks in sync with `apt` upgrade cycles; bump
+      `COMPONENT.toml` `next_milestone` when a gate flips.
