@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~334 LOC + 1 shell script(s), ~69 LOC + shell tool(s): `sigmaos-snapshot`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** fix: normalize depends_on entries to fleet repo names (2026-12-22)
-- **Working tree:** 6 uncommitted change(s)
+- **Last commit:** docs: sync real component description across manifest, README, STATUS, and wiki (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
