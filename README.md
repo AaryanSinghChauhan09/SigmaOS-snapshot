@@ -29,6 +29,12 @@ Related but distinct components:
   Btrfs subvolumes directly; this crate is the Rust-native core for the same
   command surface.
 
+## What's next
+
+- Declared next milestone: Scheduled snapshot automation
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
