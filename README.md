@@ -40,7 +40,7 @@ Related but distinct components:
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
-- [SigmaOS-btrfs-subvols](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols) — declared dependency
+- [SigmaOS-btrfs-subvols](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols) — Btrfs subvolume and snapshot lifecycle manager.
 
 ## Debian-Track Readiness (Debian/Mint-style stability)
 
