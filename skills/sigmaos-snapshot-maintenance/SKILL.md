@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-snapshot` code, tests, manifests, or 
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "system_snapshots" |
-| **Depends on** | "sigmaos-btrfs-subvols" |
+| **Depends on** | "SigmaOS-btrfs-subvols" |
 
 ## 2. Current Status
 
